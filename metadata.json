@@ -1,0 +1,6 @@
+{
+  "name": "Neta Launcher",
+  "description": "Custom EV cockpit launcher for Neta V II with GPS speedometer, trip computer, media controls, and app drawer",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

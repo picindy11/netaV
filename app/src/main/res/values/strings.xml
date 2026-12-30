@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Neta Launcher</string>
+    <string name="accessibility_service_label">Neta 1-TAP ตั้งค่ารถอัตโนมัติ</string>
+    <string name="accessibility_service_description">ใช้เฉพาะตอนคุณกดปุ่มทางลัด 1-TAP ใน Neta Launcher เพื่อช่วยกดสลับสวิตช์หน้า ตั้งค่ารถ และ ช่วยขับขี่ บนจอรถ Neta V II แทนคุณอัตโนมัติ</string>
+</resources>
